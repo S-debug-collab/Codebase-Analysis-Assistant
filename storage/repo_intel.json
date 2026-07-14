@@ -1,0 +1,611 @@
+{
+  "client\\eslint.config.js": {
+    "file_path": "client\\eslint.config.js",
+    "language": "javascript",
+    "imports": [
+      "@eslint/js",
+      "eslint-plugin-react-hooks",
+      "eslint-plugin-react-refresh",
+      "eslint/config",
+      "globals"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\package-lock.json": {
+    "file_path": "client\\package-lock.json",
+    "language": null,
+    "imports": [],
+    "classes": [],
+    "functions": []
+  },
+  "client\\package.json": {
+    "file_path": "client\\package.json",
+    "language": null,
+    "imports": [],
+    "classes": [],
+    "functions": []
+  },
+  "client\\README.md": {
+    "file_path": "client\\README.md",
+    "language": null,
+    "imports": [],
+    "classes": [],
+    "functions": []
+  },
+  "client\\vite.config.js": {
+    "file_path": "client\\vite.config.js",
+    "language": "javascript",
+    "imports": [
+      "@tailwindcss/vite",
+      "vite"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\App.jsx": {
+    "file_path": "client\\src\\App.jsx",
+    "language": "javascript",
+    "imports": [
+      "./app/features/authSlice",
+      "./configs/api",
+      "./pages/Dashboard",
+      "./pages/Home",
+      "./pages/Layout",
+      "./pages/Login",
+      "./pages/Preview",
+      "./pages/ResumeBuilder",
+      "react",
+      "react-hot-toast",
+      "react-redux",
+      "react-router-dom"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\main.jsx": {
+    "file_path": "client\\src\\main.jsx",
+    "language": "javascript",
+    "imports": [
+      "./App.jsx",
+      "./app/store.js",
+      "./index.css",
+      "react",
+      "react-dom/client",
+      "react-redux",
+      "react-router-dom"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\app\\store.js": {
+    "file_path": "client\\src\\app\\store.js",
+    "language": "javascript",
+    "imports": [
+      "./features/authSlice",
+      "@reduxjs/toolkit"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\app\\features\\authSlice.js": {
+    "file_path": "client\\src\\app\\features\\authSlice.js",
+    "language": "javascript",
+    "imports": [
+      "@reduxjs/toolkit"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\assets\\assets.js": {
+    "file_path": "client\\src\\assets\\assets.js",
+    "language": "javascript",
+    "imports": [
+      "./dummy_profile.png"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\assets\\templates\\ClassicTemplate.jsx": {
+    "file_path": "client\\src\\assets\\templates\\ClassicTemplate.jsx",
+    "language": "javascript",
+    "imports": [
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\assets\\templates\\MinimalImageTemplate.jsx": {
+    "file_path": "client\\src\\assets\\templates\\MinimalImageTemplate.jsx",
+    "language": "javascript",
+    "imports": [
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\assets\\templates\\MinimalTemplate.jsx": {
+    "file_path": "client\\src\\assets\\templates\\MinimalTemplate.jsx",
+    "language": "javascript",
+    "imports": [
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\assets\\templates\\ModernTemplate.jsx": {
+    "file_path": "client\\src\\assets\\templates\\ModernTemplate.jsx",
+    "language": "javascript",
+    "imports": [
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\ColorPicker.jsx": {
+    "file_path": "client\\src\\Components\\ColorPicker.jsx",
+    "language": "javascript",
+    "imports": [
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\EducationForm.jsx": {
+    "file_path": "client\\src\\Components\\EducationForm.jsx",
+    "language": "javascript",
+    "imports": [
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\ExperienceForm.jsx": {
+    "file_path": "client\\src\\Components\\ExperienceForm.jsx",
+    "language": "javascript",
+    "imports": [
+      "../configs/api.js",
+      "lucide-react",
+      "react",
+      "react-hot-toast",
+      "react-redux"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\Loader.jsx": {
+    "file_path": "client\\src\\Components\\Loader.jsx",
+    "language": "javascript",
+    "imports": [
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\Navbar.jsx": {
+    "file_path": "client\\src\\Components\\Navbar.jsx",
+    "language": "javascript",
+    "imports": [
+      "../app/features/authSlice",
+      "react",
+      "react-redux",
+      "react-router-dom"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\PersonalInfoForm.jsx": {
+    "file_path": "client\\src\\Components\\PersonalInfoForm.jsx",
+    "language": "javascript",
+    "imports": [
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\ProfessionalSummaryForm.jsx": {
+    "file_path": "client\\src\\Components\\ProfessionalSummaryForm.jsx",
+    "language": "javascript",
+    "imports": [
+      "../configs/api.js",
+      "lucide-react",
+      "react",
+      "react-hot-toast",
+      "react-redux"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\ProjectForm.jsx": {
+    "file_path": "client\\src\\Components\\ProjectForm.jsx",
+    "language": "javascript",
+    "imports": [
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\SkillsForm.jsx": {
+    "file_path": "client\\src\\Components\\SkillsForm.jsx",
+    "language": "javascript",
+    "imports": [
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\TemplateSelector.jsx": {
+    "file_path": "client\\src\\Components\\TemplateSelector.jsx",
+    "language": "javascript",
+    "imports": [
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\Home\\Banner.jsx": {
+    "file_path": "client\\src\\Components\\Home\\Banner.jsx",
+    "language": "javascript",
+    "imports": [
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\Home\\CallToAction.jsx": {
+    "file_path": "client\\src\\Components\\Home\\CallToAction.jsx",
+    "language": "javascript",
+    "imports": [
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\Home\\Features.jsx": {
+    "file_path": "client\\src\\Components\\Home\\Features.jsx",
+    "language": "javascript",
+    "imports": [
+      "./Title",
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\Home\\Footer.jsx": {
+    "file_path": "client\\src\\Components\\Home\\Footer.jsx",
+    "language": "javascript",
+    "imports": [
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\Home\\Hero.jsx": {
+    "file_path": "client\\src\\Components\\Home\\Hero.jsx",
+    "language": "javascript",
+    "imports": [
+      "react",
+      "react-redux",
+      "react-router-dom"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\Home\\Testimonial.jsx": {
+    "file_path": "client\\src\\Components\\Home\\Testimonial.jsx",
+    "language": "javascript",
+    "imports": [
+      "./Title",
+      "lucide-react",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\Components\\Home\\Title.jsx": {
+    "file_path": "client\\src\\Components\\Home\\Title.jsx",
+    "language": "javascript",
+    "imports": [
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\configs\\api.js": {
+    "file_path": "client\\src\\configs\\api.js",
+    "language": "javascript",
+    "imports": [
+      "axios"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\pages\\Dashboard.jsx": {
+    "file_path": "client\\src\\pages\\Dashboard.jsx",
+    "language": "javascript",
+    "imports": [
+      "../assets/assets",
+      "../configs/api",
+      "lucide-react",
+      "react",
+      "react-hot-toast",
+      "react-pdftotext",
+      "react-redux",
+      "react-router-dom"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\pages\\Home.jsx": {
+    "file_path": "client\\src\\pages\\Home.jsx",
+    "language": "javascript",
+    "imports": [
+      "../Components/Home/Banner",
+      "../Components/Home/CallToAction",
+      "../Components/Home/Features",
+      "../Components/Home/Footer",
+      "../Components/Home/Hero",
+      "../Components/Home/Testimonial",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\pages\\Layout.jsx": {
+    "file_path": "client\\src\\pages\\Layout.jsx",
+    "language": "javascript",
+    "imports": [
+      "../Components/Loader",
+      "../Components/Navbar",
+      "./Login",
+      "react",
+      "react-redux",
+      "react-router-dom"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\pages\\Login.jsx": {
+    "file_path": "client\\src\\pages\\Login.jsx",
+    "language": "javascript",
+    "imports": [
+      "../app/features/authSlice",
+      "../configs/api",
+      "lucide-react",
+      "react",
+      "react-hot-toast",
+      "react-redux",
+      "react-router-dom"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\pages\\Preview.jsx": {
+    "file_path": "client\\src\\pages\\Preview.jsx",
+    "language": "javascript",
+    "imports": [
+      "../assets/assets",
+      "../configs/api",
+      "./ResumePreview",
+      "lucide-react",
+      "react",
+      "react-router-dom"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\pages\\ResumeBuilder.jsx": {
+    "file_path": "client\\src\\pages\\ResumeBuilder.jsx",
+    "language": "javascript",
+    "imports": [
+      "../Components/ColorPicker",
+      "../Components/EducationForm",
+      "../Components/ExperienceForm",
+      "../Components/PersonalInfoForm",
+      "../Components/ProfessionalSummaryForm",
+      "../Components/ProjectForm",
+      "../Components/SkillsForm",
+      "../Components/TemplateSelector",
+      "../assets/assets",
+      "../configs/api",
+      "./ResumePreview",
+      "lucide-react",
+      "react",
+      "react-hot-toast",
+      "react-redux",
+      "react-router-dom"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "client\\src\\pages\\ResumePreview.jsx": {
+    "file_path": "client\\src\\pages\\ResumePreview.jsx",
+    "language": "javascript",
+    "imports": [
+      "../assets/templates/ClassicTemplate",
+      "../assets/templates/MinimalImageTemplate",
+      "../assets/templates/MinimalTemplate",
+      "../assets/templates/ModernTemplate",
+      "react"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\package-lock.json": {
+    "file_path": "server\\package-lock.json",
+    "language": null,
+    "imports": [],
+    "classes": [],
+    "functions": []
+  },
+  "server\\package.json": {
+    "file_path": "server\\package.json",
+    "language": null,
+    "imports": [],
+    "classes": [],
+    "functions": []
+  },
+  "server\\server.js": {
+    "file_path": "server\\server.js",
+    "language": "javascript",
+    "imports": [
+      "./configs/db.js",
+      "./routes/aiRoutes.js",
+      "./routes/resumeRouter.js",
+      "./routes/userRouter.js",
+      "cors",
+      "dotenv/config",
+      "express"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\configs\\ai.js": {
+    "file_path": "server\\configs\\ai.js",
+    "language": "javascript",
+    "imports": [
+      "openai"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\configs\\db.js": {
+    "file_path": "server\\configs\\db.js",
+    "language": "javascript",
+    "imports": [
+      "mongoose"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\configs\\imageKit.js": {
+    "file_path": "server\\configs\\imageKit.js",
+    "language": "javascript",
+    "imports": [
+      "@imagekit/nodejs"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\configs\\multer.js": {
+    "file_path": "server\\configs\\multer.js",
+    "language": "javascript",
+    "imports": [
+      "multer"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\controllers\\aiController.js": {
+    "file_path": "server\\controllers\\aiController.js",
+    "language": "javascript",
+    "imports": [
+      "../configs/ai.js",
+      "../models/Resume.js"
+    ],
+    "classes": [],
+    "functions": [
+      {
+        "name": "formatDate",
+        "start_line": 172,
+        "end_line": null
+      }
+    ]
+  },
+  "server\\controllers\\resumeController.js": {
+    "file_path": "server\\controllers\\resumeController.js",
+    "language": "javascript",
+    "imports": [
+      "../configs/imageKit.js",
+      "../models/Resume.js",
+      "fs",
+      "querystring"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\controllers\\userController.js": {
+    "file_path": "server\\controllers\\userController.js",
+    "language": "javascript",
+    "imports": [
+      "../models/Resume.js",
+      "../models/User.js",
+      "bcrypt",
+      "jsonwebtoken"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\middlewares\\authMiddleware.js": {
+    "file_path": "server\\middlewares\\authMiddleware.js",
+    "language": "javascript",
+    "imports": [
+      "jsonwebtoken"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\models\\Resume.js": {
+    "file_path": "server\\models\\Resume.js",
+    "language": "javascript",
+    "imports": [
+      "mongoose"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\models\\User.js": {
+    "file_path": "server\\models\\User.js",
+    "language": "javascript",
+    "imports": [
+      "bcrypt",
+      "mongoose"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\routes\\aiRoutes.js": {
+    "file_path": "server\\routes\\aiRoutes.js",
+    "language": "javascript",
+    "imports": [
+      "../controllers/aiController.js",
+      "../middlewares/authMiddleware.js",
+      "express"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\routes\\resumeRouter.js": {
+    "file_path": "server\\routes\\resumeRouter.js",
+    "language": "javascript",
+    "imports": [
+      "../configs/multer.js",
+      "../controllers/resumeController.js",
+      "../middlewares/authMiddleware.js",
+      "express"
+    ],
+    "classes": [],
+    "functions": []
+  },
+  "server\\routes\\userRouter.js": {
+    "file_path": "server\\routes\\userRouter.js",
+    "language": "javascript",
+    "imports": [
+      "../controllers/userController.js",
+      "../middlewares/authMiddleware.js",
+      "express"
+    ],
+    "classes": [],
+    "functions": []
+  }
+}

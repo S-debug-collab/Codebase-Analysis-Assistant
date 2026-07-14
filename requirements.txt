@@ -1,0 +1,16 @@
+# Core (always required)
+llama-index-core>=0.11
+llama-index-embeddings-huggingface>=0.3
+llama-index-vector-stores-faiss>=0.2
+faiss-cpu>=1.8
+tree-sitter-languages>=1.10
+sentence-transformers>=3.0
+streamlit>=1.37
+python-dotenv>=1.0
+requests>=2.31
+watchdog>=4.0
+rank-bm25>=0.2.2
+
+# Default LLM provider (Claude). If you switch LLM_PROVIDER, see
+# requirements-llm-extra.txt for the SDK your chosen provider needs.
+anthropic>=0.34

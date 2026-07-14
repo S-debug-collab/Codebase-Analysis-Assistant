@@ -1,0 +1,12 @@
+# Install only the line matching the LLM_PROVIDER you set in .env --
+# the default (anthropic) is already in requirements.txt and needs nothing here.
+
+# LLM_PROVIDER=openai
+# openai>=1.40
+
+# LLM_PROVIDER=gemini
+# google-genai>=0.3
+
+# LLM_PROVIDER=ollama
+# (no extra package needed -- uses `requests`, already in requirements.txt.
+#  Just make sure the Ollama daemon is running locally: https://ollama.com)

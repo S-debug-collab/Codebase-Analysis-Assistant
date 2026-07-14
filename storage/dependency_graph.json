@@ -1,0 +1,348 @@
+{
+  "nodes": {
+    "client\\eslint.config.js": {
+      "type": "file",
+      "file_path": "client\\eslint.config.js",
+      "name": "client\\eslint.config.js",
+      "language": "javascript"
+    },
+    "client\\package-lock.json": {
+      "type": "file",
+      "file_path": "client\\package-lock.json",
+      "name": "client\\package-lock.json",
+      "language": null
+    },
+    "client\\package.json": {
+      "type": "file",
+      "file_path": "client\\package.json",
+      "name": "client\\package.json",
+      "language": null
+    },
+    "client\\README.md": {
+      "type": "file",
+      "file_path": "client\\README.md",
+      "name": "client\\README.md",
+      "language": null
+    },
+    "client\\vite.config.js": {
+      "type": "file",
+      "file_path": "client\\vite.config.js",
+      "name": "client\\vite.config.js",
+      "language": "javascript"
+    },
+    "client\\src\\App.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\App.jsx",
+      "name": "client\\src\\App.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\main.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\main.jsx",
+      "name": "client\\src\\main.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\app\\store.js": {
+      "type": "file",
+      "file_path": "client\\src\\app\\store.js",
+      "name": "client\\src\\app\\store.js",
+      "language": "javascript"
+    },
+    "client\\src\\app\\features\\authSlice.js": {
+      "type": "file",
+      "file_path": "client\\src\\app\\features\\authSlice.js",
+      "name": "client\\src\\app\\features\\authSlice.js",
+      "language": "javascript"
+    },
+    "client\\src\\assets\\assets.js": {
+      "type": "file",
+      "file_path": "client\\src\\assets\\assets.js",
+      "name": "client\\src\\assets\\assets.js",
+      "language": "javascript"
+    },
+    "client\\src\\assets\\templates\\ClassicTemplate.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\assets\\templates\\ClassicTemplate.jsx",
+      "name": "client\\src\\assets\\templates\\ClassicTemplate.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\assets\\templates\\MinimalImageTemplate.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\assets\\templates\\MinimalImageTemplate.jsx",
+      "name": "client\\src\\assets\\templates\\MinimalImageTemplate.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\assets\\templates\\MinimalTemplate.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\assets\\templates\\MinimalTemplate.jsx",
+      "name": "client\\src\\assets\\templates\\MinimalTemplate.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\assets\\templates\\ModernTemplate.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\assets\\templates\\ModernTemplate.jsx",
+      "name": "client\\src\\assets\\templates\\ModernTemplate.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\ColorPicker.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\ColorPicker.jsx",
+      "name": "client\\src\\Components\\ColorPicker.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\EducationForm.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\EducationForm.jsx",
+      "name": "client\\src\\Components\\EducationForm.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\ExperienceForm.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\ExperienceForm.jsx",
+      "name": "client\\src\\Components\\ExperienceForm.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\Loader.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\Loader.jsx",
+      "name": "client\\src\\Components\\Loader.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\Navbar.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\Navbar.jsx",
+      "name": "client\\src\\Components\\Navbar.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\PersonalInfoForm.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\PersonalInfoForm.jsx",
+      "name": "client\\src\\Components\\PersonalInfoForm.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\ProfessionalSummaryForm.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\ProfessionalSummaryForm.jsx",
+      "name": "client\\src\\Components\\ProfessionalSummaryForm.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\ProjectForm.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\ProjectForm.jsx",
+      "name": "client\\src\\Components\\ProjectForm.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\SkillsForm.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\SkillsForm.jsx",
+      "name": "client\\src\\Components\\SkillsForm.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\TemplateSelector.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\TemplateSelector.jsx",
+      "name": "client\\src\\Components\\TemplateSelector.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\Home\\Banner.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\Home\\Banner.jsx",
+      "name": "client\\src\\Components\\Home\\Banner.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\Home\\CallToAction.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\Home\\CallToAction.jsx",
+      "name": "client\\src\\Components\\Home\\CallToAction.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\Home\\Features.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\Home\\Features.jsx",
+      "name": "client\\src\\Components\\Home\\Features.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\Home\\Footer.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\Home\\Footer.jsx",
+      "name": "client\\src\\Components\\Home\\Footer.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\Home\\Hero.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\Home\\Hero.jsx",
+      "name": "client\\src\\Components\\Home\\Hero.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\Home\\Testimonial.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\Home\\Testimonial.jsx",
+      "name": "client\\src\\Components\\Home\\Testimonial.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\Components\\Home\\Title.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\Components\\Home\\Title.jsx",
+      "name": "client\\src\\Components\\Home\\Title.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\configs\\api.js": {
+      "type": "file",
+      "file_path": "client\\src\\configs\\api.js",
+      "name": "client\\src\\configs\\api.js",
+      "language": "javascript"
+    },
+    "client\\src\\pages\\Dashboard.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\pages\\Dashboard.jsx",
+      "name": "client\\src\\pages\\Dashboard.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\pages\\Home.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\pages\\Home.jsx",
+      "name": "client\\src\\pages\\Home.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\pages\\Layout.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\pages\\Layout.jsx",
+      "name": "client\\src\\pages\\Layout.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\pages\\Login.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\pages\\Login.jsx",
+      "name": "client\\src\\pages\\Login.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\pages\\Preview.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\pages\\Preview.jsx",
+      "name": "client\\src\\pages\\Preview.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\pages\\ResumeBuilder.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\pages\\ResumeBuilder.jsx",
+      "name": "client\\src\\pages\\ResumeBuilder.jsx",
+      "language": "javascript"
+    },
+    "client\\src\\pages\\ResumePreview.jsx": {
+      "type": "file",
+      "file_path": "client\\src\\pages\\ResumePreview.jsx",
+      "name": "client\\src\\pages\\ResumePreview.jsx",
+      "language": "javascript"
+    },
+    "server\\package-lock.json": {
+      "type": "file",
+      "file_path": "server\\package-lock.json",
+      "name": "server\\package-lock.json",
+      "language": null
+    },
+    "server\\package.json": {
+      "type": "file",
+      "file_path": "server\\package.json",
+      "name": "server\\package.json",
+      "language": null
+    },
+    "server\\server.js": {
+      "type": "file",
+      "file_path": "server\\server.js",
+      "name": "server\\server.js",
+      "language": "javascript"
+    },
+    "server\\configs\\ai.js": {
+      "type": "file",
+      "file_path": "server\\configs\\ai.js",
+      "name": "server\\configs\\ai.js",
+      "language": "javascript"
+    },
+    "server\\configs\\db.js": {
+      "type": "file",
+      "file_path": "server\\configs\\db.js",
+      "name": "server\\configs\\db.js",
+      "language": "javascript"
+    },
+    "server\\configs\\imageKit.js": {
+      "type": "file",
+      "file_path": "server\\configs\\imageKit.js",
+      "name": "server\\configs\\imageKit.js",
+      "language": "javascript"
+    },
+    "server\\configs\\multer.js": {
+      "type": "file",
+      "file_path": "server\\configs\\multer.js",
+      "name": "server\\configs\\multer.js",
+      "language": "javascript"
+    },
+    "server\\controllers\\aiController.js": {
+      "type": "file",
+      "file_path": "server\\controllers\\aiController.js",
+      "name": "server\\controllers\\aiController.js",
+      "language": "javascript"
+    },
+    "server\\controllers\\aiController.js::formatDate": {
+      "type": "function",
+      "file_path": "server\\controllers\\aiController.js",
+      "name": "formatDate",
+      "start_line": 172,
+      "end_line": null,
+      "role": null,
+      "accesses_db": false,
+      "db_hints": [],
+      "is_api_route": false,
+      "route": null,
+      "http_method": null
+    },
+    "server\\controllers\\resumeController.js": {
+      "type": "file",
+      "file_path": "server\\controllers\\resumeController.js",
+      "name": "server\\controllers\\resumeController.js",
+      "language": "javascript"
+    },
+    "server\\controllers\\userController.js": {
+      "type": "file",
+      "file_path": "server\\controllers\\userController.js",
+      "name": "server\\controllers\\userController.js",
+      "language": "javascript"
+    },
+    "server\\middlewares\\authMiddleware.js": {
+      "type": "file",
+      "file_path": "server\\middlewares\\authMiddleware.js",
+      "name": "server\\middlewares\\authMiddleware.js",
+      "language": "javascript"
+    },
+    "server\\models\\Resume.js": {
+      "type": "file",
+      "file_path": "server\\models\\Resume.js",
+      "name": "server\\models\\Resume.js",
+      "language": "javascript"
+    },
+    "server\\models\\User.js": {
+      "type": "file",
+      "file_path": "server\\models\\User.js",
+      "name": "server\\models\\User.js",
+      "language": "javascript"
+    },
+    "server\\routes\\aiRoutes.js": {
+      "type": "file",
+      "file_path": "server\\routes\\aiRoutes.js",
+      "name": "server\\routes\\aiRoutes.js",
+      "language": "javascript"
+    },
+    "server\\routes\\resumeRouter.js": {
+      "type": "file",
+      "file_path": "server\\routes\\resumeRouter.js",
+      "name": "server\\routes\\resumeRouter.js",
+      "language": "javascript"
+    },
+    "server\\routes\\userRouter.js": {
+      "type": "file",
+      "file_path": "server\\routes\\userRouter.js",
+      "name": "server\\routes\\userRouter.js",
+      "language": "javascript"
+    }
+  },
+  "edges": []
+}
