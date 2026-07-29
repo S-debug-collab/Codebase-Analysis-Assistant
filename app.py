@@ -1,14 +1,3 @@
-"""Streamlit front-end: developer-friendly chat interface over the indexed
-codebase, with a persistent Source Explorer panel showing exactly which
-chunks (file, class/function, line range) grounded the latest answer.
-
-Also includes an in-UI setup flow (point at a local path or a Git URL,
-build the index, then chat) so the whole thing runs from the browser --
-`reindex.py` still exists and works from the CLI for automation/CI, but
-it's no longer a required first step.
-
-Run with: streamlit run app.py"""
-
 import os
 import shutil
 import subprocess
